@@ -4,7 +4,7 @@ A Streamlit web app that estimates a Titanic passenger's chance of survival from
 
 **Live app:** ADD_YOUR_APP_LINK
 
-![Prediction screenshot](screenshot.png)
+https://titanic-survival-app-7aficjoymsnecevw3qrahp.streamlit.app
 
 ## Model
 Decision tree (`max_depth=4`) built with scikit-learn. Test accuracy is 77.7% against a 61.5% baseline.
